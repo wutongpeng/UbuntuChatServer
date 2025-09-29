@@ -1,5 +1,5 @@
 /*插入头像*/
-UPDATE  USERINFO  SET PHOTOID  = 'Image/Head/184_100.gif';
+UPDATE  USERINFO  SET PICTURE  = 'Image/Head/184_100.gif';
 /*添加好友备注列*/
 ALTER TABLE friends ADD COLUMN REMARKS VARCHAR(30) DEFAULT '' COMMENT '好友备注'; 
 /*删除好友序号列*/

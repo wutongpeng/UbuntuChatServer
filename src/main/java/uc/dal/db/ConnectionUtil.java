@@ -50,7 +50,7 @@ public class ConnectionUtil {
 	
 	private static void initParameter() {
 		Properties prop = new Properties();
-		InputStream in = Object.class.getResourceAsStream("/application.properties");
+		InputStream in = ConnectionUtil.class.getResourceAsStream("/application.properties");
 		try {    		
 			if(in == null)
 				throw new Exception("InputStream 读取失败！");
